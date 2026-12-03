@@ -6,4 +6,4 @@ Computer Information Systems student at **Georgia State University**, concentrat
 - 💡 Involved in: Girls Who Code Loop @ GSU · STARS @ GSU 
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/ilma-ahmed)
 
-⭐ *Projects coming soon!*
+⭐ *Check out my projects below!*
